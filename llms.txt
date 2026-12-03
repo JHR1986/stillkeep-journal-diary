@@ -20,6 +20,8 @@ These four pages offer distinct prompts and examples for using Stillkeep to reme
 
 ### Company milestones
 
+* [Stillkeep Rankings & Recognition](https://stillkeep.app/rankings.html): Dated third-party journal app rankings and industry list inclusions for 2026, with source links and distinctions between ranked placements and directory inclusions.
+
 * [Stillkeep 2026 Year in Review](https://stillkeep.app/stillkeep-2026-year-in-review.html): First-year product releases, growth, historical App Store screenshots and milestones.
 
 ### Product pages
